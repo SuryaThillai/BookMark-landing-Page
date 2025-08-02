@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+
+.container {
+    /* @apply mx-auto px-[1rem]; */
+    @apply mx-auto px-4;
+    font-family: 'Poppins', sans-serif;
+}
+
+@theme{
+    --breakpoint-lg: 1024px;
+    --breakpoint-xl:1124px
+    --breakpoint-2xl: 1124px;
+    --color-bookmark-purple: #5267DF,
+    --color-bookmark-red:#FA5959,
+    --color-bookmark-blue:#242A45,
+    --color-bookmark-green:#9194A2,
+    --color-bookmark-white:#f7f7f7,
+}
+
+.btn{
+    @apply px-6 py-3 rounded-md shadow-md transition duration-300;
+}
+
+.btn-purple{
+    @apply bg-[#5267DF] text-white 
+}
+
+.btn-white{
+    @apply bg-[#f7f7f7]
+}
